@@ -39,3 +39,19 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+.env
+.env.local
+.env.*.local
+
+# iOS sensitive files
+ios/Pods/
+ios/*.xcworkspace
+
+# Android sensitive files
+android/app/build/
+android/app/release/
+android/app/debug/
+*.keystore
+!debug.keystore
+local.properties
